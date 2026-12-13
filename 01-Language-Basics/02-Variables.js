@@ -1,60 +1,82 @@
-// Variable declaration
+
+// ==========================================
+// JAVASCRIPT VARIABLES
+// ==========================================
+
+// CONCEPT 1: Variable declaration and initialization
+// Declaration means creating a variable.
+// Initialization means assigning a value for the first time.
+
+// let is used when the value may change later.
 let name = "Rithu";
 let college = "VSB";
 let dept = "IT";
-let CGPA = 8.45;
+let cgpa = 8.45;
+
 console.log(name);
 console.log(college);
-console.timeLog(dept);
-console.log(CGPA);
+console.log(dept);
+console.log(cgpa);
+
+
+// CONCEPT 2: const variables
+// const is used when we do not want to reassign the variable.
+// A const variable must be initialized when declared.
 
 const country = "India";
-const course_name = "Playwright Automation";
-const graduation_year = 2027;
+const courseName = "Playwright Automation";
+const graduationYear = 2027;
 
 console.log(country);
-console.log(course_name);
-console.log(graduation_year);
+console.log(courseName);
+console.log(graduationYear);
 
-// Initialization and reassignment
-var a;
+
+// CONCEPT 3: Declaration and initialization separately
+// A let variable can be declared first and initialized later.
+
+let marks;
+console.log(marks); // undefined
+
+marks = 80;
+console.log(marks);
+
+marks = 90;
+console.log(marks);
+
+
+// CONCEPT 4: var declaration and reassignment
+// var allows reassignment and redeclaration in the same scope.
+
+var a = 10;
+a = 20; // Reassignment
+var a = 30; // Redeclaration
+
 console.log(a);
-a = 20;
-var a = 22;
-console.log(a);
-int b = 10;
 
-// Understanding var
 
-var x = 10;
-a = 11;
-var x = 12;
-console.log(x);
+// CONCEPT 5: let reassignment
+// let allows reassignment.
+// It does not allow redeclaration in the same scope.
 
-// Understanding let
+let b = 10;
+b = 20;
 
-let y = 10;
-y = 11;
-let y = 12;
+console.log(b);
 
-// understanding const
 
-const z = 10;
-z = 12;
-const obj = {
-    name = "Rithu",
-    age = 20,
-    dept = "IT"
-}
-obj.age = 22;
-console.log(obj.age);
+// CONCEPT 6: const and objects
+// A const object cannot be reassigned to a different object.
+// However, its existing properties can be modified.
 
-// Hoisting
+const student = {
+    name: "Rithu",
+    age: 20,
+    dept: "IT"
+};
 
-console.log(h);
-var h = 10;
-console.log(lh);
-let hl = 12;
-console.log(hc);
-const hc = 20;
+student.age = 22;
 
+console.log(student.name);
+console.log(student.age);
+console.log(student.dept);
