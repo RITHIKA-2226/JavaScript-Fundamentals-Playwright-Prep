@@ -1,0 +1,42 @@
+
+/*
+Topic: Variable Shadowing
+
+Explanation:
+1. Variable shadowing happens when an inner scope declares
+   a variable with the same name as an outer scope variable.
+2. JavaScript uses the nearest variable in the current scope.
+3. The outer variable is not modified by the inner declaration.
+*/
+
+// Global variable
+let name = "Global Rithika";
+
+function student() {
+
+    // Local variable shadows the global variable
+    let name = "Local Rithika";
+
+    // Prints the local variable
+    console.log(name);
+}
+
+// Calling the function
+student();
+
+// Prints the global variable
+console.log(name);
+
+/*
+Expected Output:
+Local Rithika
+Global Rithika
+
+Variable tracking:
+Global name -> "Global Rithika" (unchanged)
+Local name  -> "Local Rithika" (separate variable)
+
+Important:
+The local variable does not change the global variable.
+It only shadows it inside the function.
+*/
