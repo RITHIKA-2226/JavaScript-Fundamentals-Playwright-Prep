@@ -1,0 +1,36 @@
+
+/*
+Topic: Scope Chain in JavaScript
+
+Explanation:
+JavaScript searches for variables from the current scope
+to the outer scope and finally to the global scope.
+*/
+
+let college = "VSB";
+
+function outer() {
+
+    let department = "IT";
+
+    function inner() {
+
+        let student = "Rithika";
+
+        console.log(student);
+        console.log(department);
+        console.log(college);
+
+    }
+
+    inner();
+}
+
+outer();
+
+/*
+Expected Output:
+Rithika
+IT
+VSB
+*/
