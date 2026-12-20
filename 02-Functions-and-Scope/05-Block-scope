@@ -1,0 +1,12 @@
+let temp = 30;
+
+if(temp > 25){
+    var coolingtemp = temp - 25;
+    console.log(coolingtemp);
+}
+else{
+    var heatingtemp = 25 - temp;
+    console.log(heatingtemp);
+}
+console.log(temp);
+console.log()
