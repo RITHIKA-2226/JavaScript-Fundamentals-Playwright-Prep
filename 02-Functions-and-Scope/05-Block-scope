@@ -9,4 +9,5 @@ else{
     console.log(heatingtemp);
 }
 console.log(temp);
-console.log()
+console.log(cooligtemp);
+console.log(heatingtemp);
