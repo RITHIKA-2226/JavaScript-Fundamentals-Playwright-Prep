@@ -1,7 +1,37 @@
-// function scope   
-function fun(){
+
+/*
+Topic: Function Scope in JavaScript
+
+Explanation:
+1. A variable declared inside a function has function scope.
+2. The variable can be accessed only within that function.
+3. Variables declared using let and const inside a function
+   cannot be accessed outside that function.
+*/
+
+// Function declaration
+function fun() {
+
+    // Local variable with function scope
     let a = 100;
+
+    // Accessing the variable inside the function
     console.log(a);
 }
+
+// Calling the function
 fun();
-console.log(a);
+
+// Trying to access the local variable outside the function
+// This causes a ReferenceError because 'a' is not defined here.
+
+// console.log(a);
+
+/*
+Expected Output:
+100
+
+Note:
+If you uncomment console.log(a), JavaScript throws:
+ReferenceError: a is not defined
+*/
